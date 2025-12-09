@@ -1,0 +1,147 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<manifest identifier="_6dgdYZFdPlj_course_id" version="1.0" xmlns="http://www.imsproject.org/xsd/imscp_rootv1p1p2" xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_rootv1p2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.imsproject.org/xsd/imscp_rootv1p1p2 imscp_rootv1p1p2.xsd http://www.imsglobal.org/xsd/imsmd_rootv1p2p1 imsmd_rootv1p2p1.xsd http://www.adlnet.org/xsd/adlcp_rootv1p2 adlcp_rootv1p2.xsd">
+  <metadata>
+    <schema>ADL SCORM</schema>
+    <schemaversion>1.2</schemaversion>
+    <lom xmlns="http://www.imsglobal.org/xsd/imsmd_rootv1p2p1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsmd_rootv1p2p1 imsmd_rootv1p2p1.xsd">
+      <general>
+        <title>
+          <langstring xml:lang="x-none">Excretion Paper 1</langstring>
+        </title>
+      </general>
+      <lifecycle>
+        <version>
+          <langstring xml:lang="x-none">1</langstring>
+        </version>
+        <status>
+          <source>
+            <langstring xml:lang="x-none">LOMv1.0</langstring>
+          </source>
+          <value>
+            <langstring xml:lang="x-none">Final</langstring>
+          </value>
+        </status>
+      </lifecycle>
+      <metametadata>
+        <metadatascheme>ADL SCORM 1.2</metadatascheme>
+      </metametadata>
+      <educational>
+        <typicallearningtime>
+          <datetime>PT0H0M0S</datetime>
+        </typicallearningtime>
+      </educational>
+      <rights>
+        <cost>
+          <source>
+            <langstring xml:lang="x-none">LOMv1.0</langstring>
+          </source>
+          <value>
+            <langstring xml:lang="x-none">yes</langstring>
+          </value>
+        </cost>
+        <copyrightandotherrestrictions>
+          <source>
+            <langstring xml:lang="x-none">LOMv1.0</langstring>
+          </source>
+          <value>
+            <langstring xml:lang="x-none">yes</langstring>
+          </value>
+        </copyrightandotherrestrictions>
+      </rights>
+    </lom>
+  </metadata>
+  <organizations default="Excretion_Paper_1_ORG">
+    <organization identifier="Excretion_Paper_1_ORG">
+      <title>Excretion Paper 1</title>
+      <item identifier="Infectious_DiseaseMalaria_SCO" isvisible="true" identifierref="__6dgdYZFdPlj_course_id_RES">
+        <title>Excretion Paper 1</title>
+        <adlcp:masteryscore>80</adlcp:masteryscore>
+      </item>
+    </organization>
+  </organizations>
+  <resources>
+    <resource identifier="__6dgdYZFdPlj_course_id_RES" type="webcontent" href="index_lms.html" adlcp:scormtype="sco">
+      <file href="story_content/thumbnail.jpg" />
+      <file href="mobile/69CJe3CQcQz_80_P_960_175_729_844.jpg" />
+      <file href="mobile/5inb3nPh1wR_80_P_981_156_853_924.jpg" />
+      <file href="mobile/69CJe3CQcQz_80_P_960_198_656_737.jpg" />
+      <file href="mobile/5lPiSBFrBJL_M_908_908.png" />
+      <file href="mobile/5bv0pTIrbUY_M_1338_1338.png" />
+      <file href="mobile/6WDnEiXdAAG_M_1234_1234.png" />
+      <file href="mobile/6U4gSyY4PNK_M_830_830.png" />
+      <file href="mobile/5kMzzudLusK_M_1440_1440.png" />
+      <file href="mobile/5tGlmFVsi3L_M_1214_1214.png" />
+      <file href="mobile/6kU6xB3LNar_M_966_966.png" />
+      <file href="mobile/6XGINOiwdCU_M_790_790.png" />
+      <file href="mobile/6jb8iEkIXIH_M_1270_1270.png" />
+      <file href="mobile/5VXK97Ggk9p_M_1440_1440.png" />
+      <file href="mobile/68KKHhzS7Jr_M_1440_1440.png" />
+      <file href="mobile/6EksvPHlXsR_M_1302_1302.png" />
+      <file href="mobile/6KdHHF95wfi_M_1308_1308.png" />
+      <file href="mobile/6XabHr2J4uY_M_630_630.png" />
+      <file href="mobile/6nqT5NEXOak_M_1218_1218.png" />
+      <file href="mobile/5v54f1cw8C3_M_1322_1322.png" />
+      <file href="mobile/6Dgf1lonn2o_M_1358_1358.png" />
+      <file href="mobile/5eB2ePxAAlu_M_1350_1350.png" />
+      <file href="mobile/5xcigvkGBgZ_M_1112_1112.png" />
+      <file href="mobile/6dJFzYlR7PT_M_1352_1352.png" />
+      <file href="mobile/6Ke75zECtKP_M_1440_1440.png" />
+      <file href="mobile/69TWAhbuz7d_M_1440_1440.png" />
+      <file href="mobile/5tMr5ufJmJT_M_1388_1388.png" />
+      <file href="mobile/6Ink7iOnB6Y_M_1204_1204.png" />
+      <file href="mobile/6CPB3TBJ3pv_M_666_666.png" />
+      <file href="mobile/5kHWFrafR83_M_1440_1440.png" />
+      <file href="mobile/6cRCNeIBHSM_M_1440_1440.png" />
+      <file href="mobile/6kSBEOnRg1U_M_1292_1292.png" />
+      <file href="meta.xml" />
+      <file href="story_content/triggers.js" />
+      <file href="story_content/user.js" />
+      <file href="html5/data/css/output.min.css" />
+      <file href="html5/data/js/5d9kGXsDhEO.js" />
+      <file href="html5/data/js/5f01B4KHYuV.js" />
+      <file href="html5/data/js/5fA2CwXYcEK.js" />
+      <file href="html5/data/js/5gbJrrHuMr0.js" />
+      <file href="html5/data/js/5gI0DOspejK.js" />
+      <file href="html5/data/js/5hfsx4cYxLS.js" />
+      <file href="html5/data/js/5j3g6cgO3ae.js" />
+      <file href="html5/data/js/5nULJ15Tf7A.js" />
+      <file href="html5/data/js/5r290ov9L8z.js" />
+      <file href="html5/data/js/5rTU6tyJQLn.js" />
+      <file href="html5/data/js/5Ufykbt3GIr.js" />
+      <file href="html5/data/js/64AjxT1xF7Z.js" />
+      <file href="html5/data/js/64HSKcE2LGr.js" />
+      <file href="html5/data/js/64tFURfy1OT.js" />
+      <file href="html5/data/js/65VsK5S5hCy.js" />
+      <file href="html5/data/js/68MRktggdVi.js" />
+      <file href="html5/data/js/6AT3YcA7UKC.js" />
+      <file href="html5/data/js/6cysU3C4o7B.js" />
+      <file href="html5/data/js/6LzI5ctwB3N.js" />
+      <file href="html5/data/js/6MiVcxB5h2p.js" />
+      <file href="html5/data/js/6n4ISMlwbM4.js" />
+      <file href="html5/data/js/6peMzRMABn3.js" />
+      <file href="html5/data/js/6REKln6n1Oj.js" />
+      <file href="html5/data/js/6UMmQzR6nSS.js" />
+      <file href="html5/data/js/6Wk2vxYclEj.js" />
+      <file href="html5/data/js/data.js" />
+      <file href="html5/data/js/frame.js" />
+      <file href="html5/data/js/paths.js" />
+      <file href="html5/lib/scripts/bootstrapper.min.js" />
+      <file href="html5/lib/scripts/frame.desktop.min.js" />
+      <file href="html5/lib/scripts/frame.mobile.min.js" />
+      <file href="html5/lib/scripts/slides.min.js" />
+      <file href="html5/lib/stylesheets/desktop.min.css" />
+      <file href="html5/lib/stylesheets/mobile.min.css" />
+      <file href="html5/lib/stylesheets/mobile-fonts/open-sans-bold.woff" />
+      <file href="html5/lib/stylesheets/mobile-fonts/open-sans-light.woff" />
+      <file href="html5/lib/stylesheets/mobile-fonts/open-sans-regular.woff" />
+      <file href="analytics-frame.html" />
+      <file href="story.html" />
+      <file href="index_lms.html" />
+      <file href="lms/AICCComm.html" />
+      <file href="lms/blank.html" />
+      <file href="lms/browsersniff.js" />
+      <file href="lms/goodbye.html" />
+      <file href="lms/scormdriver.js" />
+    </resource>
+  </resources>
+</manifest>
